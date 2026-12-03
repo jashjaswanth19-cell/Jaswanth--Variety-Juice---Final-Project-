@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Variety Juice | Juices and shakes in SG Palya, Bengaluru</title>
+<meta name="description" content="Variety Juice is a neighbourhood juice and shake shop in Venkateshwara Layout, SG Palya, Bengaluru. See the menu with prices, call us or get directions.">
+<meta name="theme-color" content="#F0D8C9">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=Fredoka:wght@500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#menu">Skip to the menu</a>
+
+<header class="site-header">
+  <div class="wrap bar">
+    <div class="brand"><a class="wordmark" href="#top" aria-label="Variety Juice, back to top"><b>VARIETY</b>JUICE</a></div>
+    <nav id="nav" class="nav" aria-label="Main">
+      <a href="#menu">Menu</a>
+      <a href="#reviews">Reviews</a>
+      <a href="#about">About</a>
+      <a href="#visit">Visit us</a>
+    </nav>
+    <div class="bar-actions">
+      <a class="btn btn-red btn-sm" href="tel:+919739324924"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2z"/></svg>Call us</a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="nav"><span class="sr">Menu</span><i></i><i></i></button>
+    </div>
+  </div>
+</header>
+
+<main id="top">
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <h1><span class="line l1"><span>Because one flavour</span></span><span class="line red">is never enough.</span></h1>
+        <p class="lead">Juices, shakes and fruit-filled favourites for every craving.</p>
+        <div class="actions">
+          <a class="btn btn-red" href="#menu"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6h12l-1.6 14a1 1 0 0 1-1 .9H8.6a1 1 0 0 1-1-.9z"/><path d="M7 11h10M13 6l3-3"/></svg>Pick your sip</a>
+          <a class="btn btn-line" href="#visit"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-7-6.2-7-11.5a7 7 0 0 1 14 0C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg>Find the shop</a>
+          <button class="btn btn-mango" type="button" id="surprise"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l2 6 6 2-6 2-2 6-2-6-6-2 6-2z"/></svg>Surprise me</button>
+        </div>
+      </div>
+
+      <div class="hero-art">
+        <!-- Shop photo, embedded in this file so it can never be blocked. To swap it, replace the src. -->
+        <div class="photo">
+          <img src="images/hero-shake.webp"
+               alt="A chocolate shake topped with chocolate sauce, sprinkles and a wafer stick" width="640" height="838" fetchpriority="high">
+        </div>
+        <svg class="star" viewBox="0 0 80 80" aria-hidden="true" focusable="false"><path d="M40 4l9 24 26 3-20 15 6 26-21-14-21 14 6-26L5 31l26-3z" fill="#F5BE43" stroke="#86173A" stroke-width="3.5" stroke-linejoin="round"/></svg>
+
+        <div class="sticker idle" id="sticker" aria-live="polite">
+          <button class="st-btn" type="button" id="stickerBtn">
+            <p class="st-top"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l2 6 6 2-6 2-2 6-2-6-6-2 6-2z"/></svg>Can&#8217;t decide?</p>
+            <p class="st-main">Tap me for a pick</p>
+          </button>
+          <a class="st-link" href="#menu" hidden>See it on the menu</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="glance" aria-label="Variety Juice at a glance">
+    <div class="wrap glance-grid">
+      <div class="stat"><b>4.3<svg viewBox="0 0 80 80" aria-hidden="true"><path d="M40 4l9 24 26 3-20 15 6 26-21-14-21 14 6-26L5 31l26-3z" fill="#C83E4D" stroke="#86173A" stroke-width="5" stroke-linejoin="round"/></svg></b><span>Google rating, 73 reviews</span></div>
+      <div class="stat"><b data-stat="drinks">79</b><span>drinks to choose from</span></div>
+      <div class="stat"><b>&#8377;<span data-stat="from">30</span></b><span>is where the menu starts</span></div>
+      <div class="stat"><b class="sm">9:30 AM to 10:30 PM</b><span>open every day</span></div>
+    </div>
+  </section>
+
+  <section id="menu" class="menu">
+    <div class="wrap">
+      <div class="ribbon" aria-hidden="true">Juices<i></i>Lime &amp; Mojito<i></i>Lassi<i></i>Milkshakes<i></i>Oreo<i></i>Snickers<i></i>Avocado</div>
+      <div class="menu-head">
+        <h2>The menu</h2>
+        <p>Cold, fruity and made simple. Pick a category or browse it all.</p>
+      </div>
+      <div class="craving">
+        <p class="craving-q">What are you craving?</p>
+        <div class="crave-chips" id="craving-chips"></div>
+        <div class="ticket" id="ticket" aria-live="polite" hidden></div>
+      </div>
+      <div class="filters" id="filters" role="group" aria-label="Filter the menu by category"></div>
+      <div id="menu-list"></div>
+      <section class="panel t-peach lab" aria-labelledby="lab-title">
+        <div>
+          <h3 class="chip" id="lab-title">Mix your own</h3>
+          <p class="panel-blurb">Pick two fruits and hit blend. We&#8217;ll tell you if it&#8217;s on the menu.</p>
+          <div class="fruit-chips" id="fruit-chips" role="group" aria-label="Choose two fruits"></div>
+          <div class="lab-actions">
+            <button class="btn btn-red" type="button" id="blend" disabled>Blend it</button>
+            <button class="btn btn-line btn-sm" type="button" id="clearMix">Start over</button>
+          </div>
+          <div class="lab-result" id="lab-result" aria-live="polite">Pick two fruits to start.</div>
+        </div>
+        <div class="lab-glass" id="lab-glass" aria-hidden="true">
+          <svg viewBox="0 0 120 180" focusable="false">
+            <defs><clipPath id="labclip"><path d="M26 30 H94 L86 156 Q85 166 75 166 H45 Q35 166 34 156 Z"/></clipPath></defs>
+            <path d="M26 30 H94 L86 156 Q85 166 75 166 H45 Q35 166 34 156 Z" fill="#FFF8F3"/>
+            <g clip-path="url(#labclip)"><rect class="layer" id="layer1" x="10" y="100" width="100" height="80" style="fill:#FFE08A;transform:scaleY(0)"/><rect class="layer" id="layer2" x="10" y="54" width="100" height="48" style="fill:#F5BE43;transform:scaleY(0)"/></g>
+            <path d="M44 44 V140" stroke="#FFF8F3" stroke-width="5" stroke-linecap="round" opacity=".6"/>
+            <g transform="rotate(14 66 60)"><rect x="61" y="4" width="10" height="108" rx="5" fill="#C83E4D" stroke="#86173A" stroke-width="4" stroke-linejoin="round"/></g>
+            <path d="M26 30 H94 L86 156 Q85 166 75 166 H45 Q35 166 34 156 Z" fill="none" stroke="#86173A" stroke-width="4" stroke-linejoin="round"/>
+          </svg>
+        </div>
+      </section>
+      <div class="menu-cta">
+        <p>Thirsty yet? Come say hi on 3rd Cross Road.</p>
+        <div class="actions">
+          <a class="btn btn-red" href="https://www.google.com/maps/dir/?api=1&destination=12.9330596,77.6084416&destination_place_id=ChIJQ92EsFIUrjsRCqsRzN4_UnU" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 11l18-8-8 18-2-8z"/></svg>Take me there</a>
+          <a class="btn btn-line" href="tel:+919739324924"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2z"/></svg>Call us</a>
+        </div>
+      </div>
+      <noscript><p>Please enable JavaScript to see the menu, or call us for today's drinks.</p></noscript>
+    </div>
+  </section>
+
+  <section id="why" class="why">
+    <div class="wrap">
+      <h2>Why you&#8217;ll love it</h2>
+      <p class="why-lead">Here is what customers say they enjoy most about Variety Juice.</p>
+      <div class="why-grid">
+        <div class="why-card"><div class="why-ic"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="8" cy="8" r="4"/><circle cx="16" cy="8" r="4"/><circle cx="12" cy="16" r="4"/></svg></div><h3>So much variety</h3><p>Juices, lassi, lime coolers, thick shakes and more. Reviewers love the range.</p></div>
+        <div class="why-card"><div class="why-ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 4h12l-1.6 15a1.5 1.5 0 0 1-1.5 1.3H9.1A1.5 1.5 0 0 1 7.6 19z"/><path d="M7 10h10"/></svg></div><h3>Generous glasses</h3><p>Customers are impressed by the size of each serving, and by how good it tastes.</p></div>
+        <div class="why-card"><div class="why-ic"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M8 14c1.2 2 6.8 2 8 0"/><path d="M9 9.5h.01M15 9.5h.01"/></svg></div><h3>Friendly service</h3><p>A friendly shopkeeper and quick orders, according to people who stop by.</p></div>
+        <div class="why-card"><div class="why-ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l9 5-9 5-9-5z"/><path d="M7 11v5c0 1.5 2.2 3 5 3s5-1.5 5-3v-5"/></svg></div><h3>A student hangout</h3><p>A regular stop for students nearby, and an easy place to meet friends, all from &#8377;<span data-stat="from">30</span>.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="reviews" class="love">
+    <div class="wrap love-grid">
+      <div>
+        <h2>People love us</h2>
+        <div class="score">
+          <b>4.3</b>
+          <svg viewBox="0 0 80 80" aria-hidden="true" focusable="false"><path d="M40 4l9 24 26 3-20 15 6 26-21-14-21 14 6-26L5 31l26-3z" fill="#F5BE43" stroke="#86173A" stroke-width="3.5" stroke-linejoin="round"/></svg>
+        </div>
+        <p class="score-note">Average rating on Google, from 73 reviews.</p>
+        <a class="btn btn-line" href="https://maps.google.com/?cid=8453889676666841866" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l2.6 5.6 6 .8-4.4 4.2 1.1 6L12 16.7 6.7 19.6l1.1-6L3.4 9.4l6-.8z"/></svg>Read the reviews</a>
+      </div>
+      <div class="quotes">
+        <figure class="quote"><blockquote>&ldquo;The variety of shakes and juices is excellent.&rdquo;</blockquote><figcaption>Google review</figcaption></figure>
+        <figure class="quote"><blockquote>&ldquo;Impressed by the quantity per serving.&rdquo;</blockquote><figcaption>Google review</figcaption></figure>
+        <figure class="quote"><blockquote>&ldquo;Yummy juices. Friendly shopkeeper.&rdquo;</blockquote><figcaption>Google review</figcaption></figure>
+        <figure class="quote"><blockquote>&ldquo;Nice and reasonable price.&rdquo;</blockquote><figcaption>Google review</figcaption></figure>
+      </div>
+    </div>
+  </section>
+
+  <section id="about" class="about">
+    <div class="wrap about-grid">
+      <h2 class="pull">Fresh drinks and simple pleasures, right in the neighbourhood.</h2>
+      <div class="about-text">
+        <p>Variety Juice is a local spot in Venkateshwara Layout, SG Palya, for refreshing juices, thick shakes and fruit-filled favourites.</p>
+        <p>Stop by for something cold, take a seat or grab it on the go, and find a favourite among the variety.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="visit" class="visit">
+    <div class="wrap visit-grid">
+      <div>
+        <h2>Visit us</h2>
+        <address>150, 3rd Cross Road, Tavarekere,<br>Venkateshwara Layout, S.G. Palya,<br>Bengaluru, Karnataka 560029</address>
+        <p><strong>Hours</strong><br>Every day, 9:30 AM to 10:30 PM</p>
+        <p><strong>Phone</strong><br><a href="tel:+919739324924">+91 97393 24924</a></p>
+        <div class="actions">
+          <a class="btn btn-cream" href="tel:+919739324924"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2z"/></svg>Call the shop</a>
+          <a class="btn btn-ghost" href="https://www.google.com/maps/dir/?api=1&destination=12.9330596,77.6084416&destination_place_id=ChIJQ92EsFIUrjsRCqsRzN4_UnU" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 11l18-8-8 18-2-8z"/></svg>Get Directions</a>
+        </div>
+        <figure class="shopfront">
+          <img src="images/shop-front.webp" alt="The Variety Juice shop front with its signboard and green and yellow striped awning" width="900" height="354" loading="lazy">
+          <figcaption><b>Variety Juice</b><br>150, 3rd Cross Road, SG Palya. Look for the green and yellow awning.</figcaption>
+        </figure>
+      </div>
+      <div class="map" id="map">
+        <svg class="map-art" viewBox="0 0 640 440" role="img" aria-label="Illustrative map showing Variety Juice on 3rd Cross Road, Venkateshwara Layout, SG Palya">
+          <rect width="640" height="440" fill="#F0D8C9"/>
+          <g fill="#E9C5AE">
+            <rect x="15" y="15" width="100" height="65" rx="10"/><rect x="145" y="15" width="140" height="65" rx="10"/><rect x="315" y="15" width="160" height="65" rx="10"/><rect x="505" y="15" width="120" height="65" rx="10"/>
+            <rect x="15" y="110" width="100" height="90" rx="10"/><rect x="145" y="110" width="140" height="90" rx="10"/><rect x="315" y="110" width="160" height="90" rx="10"/><rect x="505" y="110" width="120" height="90" rx="10"/>
+            <rect x="15" y="232" width="100" height="88" rx="10"/><rect x="145" y="232" width="140" height="88" rx="10"/><rect x="315" y="232" width="160" height="88" rx="10"/><rect x="505" y="232" width="120" height="88" rx="10"/>
+            <rect x="15" y="352" width="100" height="73" rx="10"/><rect x="145" y="352" width="140" height="73" rx="10"/><rect x="315" y="352" width="160" height="73" rx="10"/><rect x="505" y="352" width="120" height="73" rx="10"/>
+          </g>
+          <g fill="#F6DDCF">
+            <rect x="30" y="125" width="30" height="24" rx="4"/><rect x="70" y="125" width="30" height="24" rx="4"/><rect x="160" y="125" width="40" height="24" rx="4"/><rect x="215" y="125" width="55" height="24" rx="4"/><rect x="330" y="125" width="50" height="24" rx="4"/><rect x="520" y="125" width="40" height="24" rx="4"/>
+            <rect x="30" y="247" width="30" height="24" rx="4"/><rect x="160" y="247" width="55" height="24" rx="4"/><rect x="330" y="247" width="40" height="24" rx="4"/><rect x="385" y="247" width="70" height="24" rx="4"/><rect x="520" y="247" width="70" height="24" rx="4"/>
+            <rect x="160" y="30" width="40" height="30" rx="4"/><rect x="330" y="30" width="60" height="30" rx="4"/><rect x="520" y="30" width="50" height="30" rx="4"/><rect x="30" y="367" width="40" height="30" rx="4"/><rect x="330" y="367" width="70" height="30" rx="4"/>
+          </g>
+          <rect x="145" y="352" width="140" height="73" rx="10" fill="#F6B9C1"/>
+          <g stroke="#FFF8F3" stroke-width="28"><path d="M0 95H640"/><path d="M0 335H640"/><path d="M130 0V440"/><path d="M300 0V440"/><path d="M490 0V440"/></g>
+          <path d="M0 215H640" stroke="#F5BE43" stroke-width="38"/>
+          <path d="M0 215H640" stroke="#FFF8F3" stroke-width="3" stroke-dasharray="14 12"/>
+          <text x="440" y="221" text-anchor="middle" font-family="Fredoka, Arial, sans-serif" font-weight="700" font-size="15" fill="#86173A">3rd Cross Rd</text>
+          <text x="22" y="66" font-family="Fredoka, Arial, sans-serif" font-weight="600" font-size="13" fill="#86173A">Venkateshwara Layout</text>
+          <text x="520" y="384" font-family="Fredoka, Arial, sans-serif" font-weight="600" font-size="13" fill="#86173A">SG Palya</text>
+          <circle cx="360" cy="190" r="12" fill="#C83E4D" class="pulse"/>
+          <path d="M360 214c-14-18-22-28-22-40a22 22 0 0 1 44 0c0 12-8 22-22 40z" fill="#C83E4D" stroke="#86173A" stroke-width="4" stroke-linejoin="round"/>
+          <circle cx="360" cy="174" r="8" fill="#FFF8F3" stroke="#86173A" stroke-width="3"/>
+          <rect x="385" y="128" width="150" height="38" rx="19" fill="#FFF8F3" stroke="#86173A" stroke-width="3.5"/>
+          <text x="460" y="153" text-anchor="middle" font-family="Fredoka, Arial, sans-serif" font-weight="700" font-size="17" fill="#C83E4D">Variety Juice</text>
+          <g transform="translate(590 50)"><circle r="20" fill="#FFF8F3" stroke="#86173A" stroke-width="3"/><path d="M0 -13L6 4H-6Z" fill="#C83E4D"/><text y="17" text-anchor="middle" font-family="Fredoka, Arial, sans-serif" font-weight="700" font-size="9" fill="#86173A">N</text></g>
+          <text x="16" y="432" font-family="DM Sans, Arial, sans-serif" font-size="11" fill="#86173A" opacity=".8">Illustrative map, not to scale</text>
+        </svg>
+        <div class="map-ui">
+          <button class="btn btn-red btn-sm" type="button" id="loadMap">Load live map</button>
+          <a class="btn btn-cream btn-sm" href="https://www.google.com/maps/search/?api=1&query=12.9330596,77.6084416&query_place_id=ChIJQ92EsFIUrjsRCqsRzN4_UnU" target="_blank" rel="noopener">Open in Google Maps</a>
+        </div>
+        <div class="map-live"></div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap foot">
+    <div>
+      <p class="wordmark small"><b>VARIETY</b>JUICE</p>
+      <p>150, 3rd Cross Road, Venkateshwara Layout, SG Palya, Bengaluru</p>
+      <p><a href="tel:+919739324924">+91 97393 24924</a></p>
+    </div>
+    <nav aria-label="Footer"><a href="#menu">Menu</a><a href="#about">About</a><a href="#visit">Visit us</a></nav>
+    <p class="closing">Fresh, cold and close by.<small>&copy; <span id="year"></span> Variety Juice</small></p>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
