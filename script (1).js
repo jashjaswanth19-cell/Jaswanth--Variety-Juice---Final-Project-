@@ -6,7 +6,7 @@
    7. Mobile menu   8. Surprise me sticker   9. Map   10. Footer year
    ========================================================== */
 /* 1. VERIFICATION FLAGS: set to true once the owner confirms; any notice marked data-unverified then disappears. */
-const VERIFIED = { menu: false, details: false };
+const VERIFIED = { menu: true, details: true };
 const reduceMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
 
 /* 2. MENU
